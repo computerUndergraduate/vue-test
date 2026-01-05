@@ -1,6 +1,8 @@
 # vue-test
 
 This template should help get you started developing with Vue 3 in Vite.
+个人练手项目
+后续会持续更新完善
 
 ## Recommended IDE Setup
 
